@@ -7,3 +7,4 @@ console_kernel_params: "video=DP-1:1540x720@60 consoleblank=0 modprobe.blacklist
 # mDNS で広告する名前（Infra.k8s の Ingress のホスト名）。.local で終わること。
 k3s_mdns_names:
   - argocd.local
+  - factory-ide.local
