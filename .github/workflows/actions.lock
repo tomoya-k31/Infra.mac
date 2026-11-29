@@ -5,7 +5,7 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/ansible-lint.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
-        - 'ansible/ansible-lint@b74fb6f73d234bf92672372cb1c10768e4018d16'
+        - 'ansible/ansible-lint@b5609548ec49df35aabb89b6cb71de8f398cd195'
     '.github/workflows/verify-lockfile.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
 dependencies:
@@ -14,9 +14,9 @@ dependencies:
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
-    'ansible/ansible-lint@b74fb6f73d234bf92672372cb1c10768e4018d16':
-        ref: 'v26.11.0'
-        commit: 'sha1-b74fb6f73d234bf92672372cb1c10768e4018d16'
+    'ansible/ansible-lint@b5609548ec49df35aabb89b6cb71de8f398cd195':
+        ref: 'v26.11.1'
+        commit: 'sha1-b5609548ec49df35aabb89b6cb71de8f398cd195'
         owner_id: 1507452
         repo_id: 12106931
         uses:
