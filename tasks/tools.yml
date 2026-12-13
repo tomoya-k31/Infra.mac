@@ -19,7 +19,7 @@
 
 - name: Install SOPS binary
   vars:
-    sops_version: "v3.10.1"
+    sops_version: "v3.13.3"
     sops_sha256: e197a40869ece97400c2ca08f195c04d39945158558b2d4203791b24022fc467
   block:
     - name: Create bin directory if it doesn't exist
